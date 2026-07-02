@@ -8,7 +8,7 @@ export default defineConfig({
 		name: 'MultiSig — Multisig Connector',
 		description:
 			'Read-only Sui multisig wallet for any dApp. Routes captured signing requests to multisig approval. Holds no keys, never signs.',
-		permissions: ['storage', 'tabs'],
+		permissions: ['storage'],
 		// No host_permissions: the extension never contacts the relay. It is fed
 		// entirely by the web app via the content-script bridge (postMessage →
 		// storage). The content script's page access comes from its own match
