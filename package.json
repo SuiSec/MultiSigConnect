@@ -1,7 +1,7 @@
 {
 	"name": "multisig-suisec-extension",
 	"private": true,
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"type": "module",
 	"scripts": {
 		"dev": "wxt",
@@ -12,9 +12,10 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@mysten/wallet-standard": "0.21.13"
+		"@mysten/wallet-standard": "0.22.5"
 	},
 	"devDependencies": {
+		"@mysten/sui": "3.1.2",
 		"typescript": "^5.8.3",
 		"vite": "^6.2.5",
 		"wxt": "^0.20.26"
